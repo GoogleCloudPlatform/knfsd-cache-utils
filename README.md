@@ -1,5 +1,8 @@
 # knfsd-cache-utils
 
+> [!CAUTION]
+> This repository is no longer maintained and is archived.
+
 **Note:** This is not an officially supported Google product. NFS re-exporting is only suited for very limited use cases. You should be extremely familiar with NFS, FS-Cache and the other components used in this repository before deploying and/or using these utilities.
 
 For questions & comments, reach out to `knfsd-cache-utils@google.com`.
